@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "dlJPfEw5mys=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Youssef Gamal\\OneDrive\\Desktop\\Task_\\CouponManagementEngine\\CouponEngine.Infrastructure\\CouponEngine.Infrastructure.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Youssef Gamal\\.nuget\\packages\\fluentvalidation\\11.9.0\\fluentvalidation.11.9.0.nupkg.sha512",
+    "C:\\Users\\Youssef Gamal\\.nuget\\packages\\fluentvalidation.dependencyinjectionextensions\\11.9.0\\fluentvalidation.dependencyinjectionextensions.11.9.0.nupkg.sha512",
+    "C:\\Users\\Youssef Gamal\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\2.1.0\\microsoft.extensions.dependencyinjection.abstractions.2.1.0.nupkg.sha512"
+  ],
+  "logs": []
+}

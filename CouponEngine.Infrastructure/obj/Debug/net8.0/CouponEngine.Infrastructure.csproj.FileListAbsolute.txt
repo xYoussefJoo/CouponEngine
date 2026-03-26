@@ -1,0 +1,17 @@
+C:\Users\Youssef Gamal\OneDrive\Desktop\Task_\CouponManagementEngine\CouponEngine.Infrastructure\bin\Debug\net8.0\CouponEngine.Infrastructure.deps.json
+C:\Users\Youssef Gamal\OneDrive\Desktop\Task_\CouponManagementEngine\CouponEngine.Infrastructure\bin\Debug\net8.0\CouponEngine.Infrastructure.dll
+C:\Users\Youssef Gamal\OneDrive\Desktop\Task_\CouponManagementEngine\CouponEngine.Infrastructure\bin\Debug\net8.0\CouponEngine.Infrastructure.pdb
+C:\Users\Youssef Gamal\OneDrive\Desktop\Task_\CouponManagementEngine\CouponEngine.Infrastructure\bin\Debug\net8.0\CouponEngine.Application.dll
+C:\Users\Youssef Gamal\OneDrive\Desktop\Task_\CouponManagementEngine\CouponEngine.Infrastructure\bin\Debug\net8.0\CouponEngine.Domain.dll
+C:\Users\Youssef Gamal\OneDrive\Desktop\Task_\CouponManagementEngine\CouponEngine.Infrastructure\bin\Debug\net8.0\CouponEngine.Application.pdb
+C:\Users\Youssef Gamal\OneDrive\Desktop\Task_\CouponManagementEngine\CouponEngine.Infrastructure\bin\Debug\net8.0\CouponEngine.Domain.pdb
+C:\Users\Youssef Gamal\OneDrive\Desktop\Task_\CouponManagementEngine\CouponEngine.Infrastructure\obj\Debug\net8.0\CouponEngine.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\Youssef Gamal\OneDrive\Desktop\Task_\CouponManagementEngine\CouponEngine.Infrastructure\obj\Debug\net8.0\CouponEngine.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Youssef Gamal\OneDrive\Desktop\Task_\CouponManagementEngine\CouponEngine.Infrastructure\obj\Debug\net8.0\CouponEngine.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\Youssef Gamal\OneDrive\Desktop\Task_\CouponManagementEngine\CouponEngine.Infrastructure\obj\Debug\net8.0\CouponEngine.Infrastructure.AssemblyInfo.cs
+C:\Users\Youssef Gamal\OneDrive\Desktop\Task_\CouponManagementEngine\CouponEngine.Infrastructure\obj\Debug\net8.0\CouponEngine.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\Youssef Gamal\OneDrive\Desktop\Task_\CouponManagementEngine\CouponEngine.Infrastructure\obj\Debug\net8.0\CouponEn.5ACB1250.Up2Date
+C:\Users\Youssef Gamal\OneDrive\Desktop\Task_\CouponManagementEngine\CouponEngine.Infrastructure\obj\Debug\net8.0\CouponEngine.Infrastructure.dll
+C:\Users\Youssef Gamal\OneDrive\Desktop\Task_\CouponManagementEngine\CouponEngine.Infrastructure\obj\Debug\net8.0\refint\CouponEngine.Infrastructure.dll
+C:\Users\Youssef Gamal\OneDrive\Desktop\Task_\CouponManagementEngine\CouponEngine.Infrastructure\obj\Debug\net8.0\CouponEngine.Infrastructure.pdb
+C:\Users\Youssef Gamal\OneDrive\Desktop\Task_\CouponManagementEngine\CouponEngine.Infrastructure\obj\Debug\net8.0\ref\CouponEngine.Infrastructure.dll

@@ -1,0 +1,11 @@
+C:\Users\Youssef Gamal\OneDrive\Desktop\Task_\CouponManagementEngine\CouponEngine.Domain\bin\Debug\net8.0\CouponEngine.Domain.deps.json
+C:\Users\Youssef Gamal\OneDrive\Desktop\Task_\CouponManagementEngine\CouponEngine.Domain\bin\Debug\net8.0\CouponEngine.Domain.dll
+C:\Users\Youssef Gamal\OneDrive\Desktop\Task_\CouponManagementEngine\CouponEngine.Domain\bin\Debug\net8.0\CouponEngine.Domain.pdb
+C:\Users\Youssef Gamal\OneDrive\Desktop\Task_\CouponManagementEngine\CouponEngine.Domain\obj\Debug\net8.0\CouponEngine.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Youssef Gamal\OneDrive\Desktop\Task_\CouponManagementEngine\CouponEngine.Domain\obj\Debug\net8.0\CouponEngine.Domain.AssemblyInfoInputs.cache
+C:\Users\Youssef Gamal\OneDrive\Desktop\Task_\CouponManagementEngine\CouponEngine.Domain\obj\Debug\net8.0\CouponEngine.Domain.AssemblyInfo.cs
+C:\Users\Youssef Gamal\OneDrive\Desktop\Task_\CouponManagementEngine\CouponEngine.Domain\obj\Debug\net8.0\CouponEngine.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Youssef Gamal\OneDrive\Desktop\Task_\CouponManagementEngine\CouponEngine.Domain\obj\Debug\net8.0\CouponEngine.Domain.dll
+C:\Users\Youssef Gamal\OneDrive\Desktop\Task_\CouponManagementEngine\CouponEngine.Domain\obj\Debug\net8.0\refint\CouponEngine.Domain.dll
+C:\Users\Youssef Gamal\OneDrive\Desktop\Task_\CouponManagementEngine\CouponEngine.Domain\obj\Debug\net8.0\CouponEngine.Domain.pdb
+C:\Users\Youssef Gamal\OneDrive\Desktop\Task_\CouponManagementEngine\CouponEngine.Domain\obj\Debug\net8.0\ref\CouponEngine.Domain.dll
